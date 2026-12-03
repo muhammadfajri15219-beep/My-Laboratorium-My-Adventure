@@ -1,0 +1,6 @@
+{
+  "name": "Acid Base Adventure",
+  "description": "Game edukasi dan laboratorium kimia virtual berbasis misi untuk menyelamatkan Kota Chemist dari krisis pH.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
